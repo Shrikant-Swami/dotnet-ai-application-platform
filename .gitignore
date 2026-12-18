@@ -361,3 +361,11 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+# Local configuration and secrets
+**/appsettings.Development.json
+**/secrets.json
+
+# Build artifacts
+**/bin/
+**/obj/
+.vs/
